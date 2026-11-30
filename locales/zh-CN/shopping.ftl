@@ -1,0 +1,51 @@
+# 购物清单
+shopping-title = 购物清单
+shopping-empty = 购物清单为空
+shopping-no-items = 购物清单中没有项目。添加食谱即可开始。
+shopping-no-recipes = 尚未选择食谱。请从食谱页面添加。
+shopping-item-count =
+    { $count ->
+       *[other] { $count } 个项目
+    }
+shopping-from-recipe = 来自 { $recipeName }
+shopping-clear-confirm = 确定要清空所有项目吗？
+shopping-added = 已将 { $itemName } 加入购物清单
+shopping-removed = 已从购物清单移除 { $itemName }
+shopping-cleared = 购物清单已清空
+shopping-export = 导出
+shopping-import = 导入
+shopping-mark-done = 标记为完成
+shopping-mark-undone = 标记为未完成
+shopping-selected-recipes = 已选食谱
+shopping-clear-all = 全部清空
+shopping-in-pantry = 你的食材库中已有
+shopping-pantry-unused = 无法读取食材库文件，因此没有从清单中扣除任何食材。
+shopping-pantry-open = 打开食材库进行修复
+shopping-remove = 移除
+shopping-extra-items = 其他项目
+shopping-add-placeholder = 添加一项，例如 牛奶 2 L
+shopping-add-label = 向购物清单添加一项
+shopping-paste-title = 粘贴的项目
+shopping-paste-add = 添加项目
+shopping-paste-remove = 忽略此行
+shopping-paste-restore = 恢复此行
+shopping-item-changed = 此项目已在别处更改，清单已刷新。请重新编辑。
+shopping-add-recipes-first = 请先添加一些食谱
+shopping-failed-to-generate = 生成购物清单失败
+shopping-warnings = 部分食谱需要检查，清单可能缺少内容：
+shopping-warning-not-a-number = { $recipe }：食谱 { $reference } 无法按 { $amount } 换算，因为它不是数字。清单按原文列入，而非其食材。
+shopping-warning-no-servings = { $recipe }：食谱 { $reference } 无法按 { $amount } 换算：它没有整数份数（如 `servings: 4`）。清单按原文列入，而非其食材。
+shopping-warning-no-yield = { $recipe }：食谱 { $reference } 无法按 { $amount } 换算：它未说明产量。请添加 yield，格式为 数字%单位，如 `yield: 500%{ $unit }`。清单按原文列入，而非其食材。
+shopping-warning-yield-unit = { $recipe }：食谱 { $reference } 无法按 { $amount } 换算：其产量单位为 { $unit }，请按 { $unit } 请求。清单按原文列入，而非其食材。
+shopping-warning-non-positive-base = { $recipe }：食谱 { $reference } 无法按 { $amount } 换算：它声明了 `{ $declared }`，没有可换算的基数。清单按原文列入，而非其食材。
+shopping-failed-to-add = 添加到购物清单失败
+shopping-error = 错误
+shopping-print = 打印
+shopping-include-in-list = 包含在购物清单中
+shopping-optional = （可选）
+shopping-copy = 复制
+shopping-copied = 已复制！
+shopping-copy-failed = 复制失败
+shopping-copy-options = 复制选项
+shopping-copy-include-aisles = 包含货架区名称
+shopping-copy-include-amounts = 包含数量
